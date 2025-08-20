@@ -1,0 +1,43 @@
+.header {
+   height: 5vh;
+   background-color: #f5f5f5; /* exemplo de cor de fundo */
+   border-bottom: 1px solid #ccc; /* exemplo de borda */
+   display: flex;
+   align-items: center;
+   padding: 0 2rem;
+}
+
+.writeBoard {
+   width: 100vw;
+   height: 90vh;
+   box-sizing: border-box;
+}
+
+.goBackButton{
+   font-size: 1.5rem; 
+   height: 8vh;
+   width: 8vh;
+   color: rgb(255, 0, 0);
+   background-color: rgb(100, 0, 0);
+}
+
+.submitButton{
+   font-size: 1.5rem; 
+   height: 8vh;
+   width: 8vh;
+   color: green;
+   background-color: rgb(0, 39, 0);
+}
+
+.footer{
+   display: flex;
+   justify-content: space-between;
+   /* align-items: center; */
+   width: 100%;
+   padding: 0 2rem;
+}
+
+.textArea{
+   width: 100%;
+   height: 100%;
+}
